@@ -8,7 +8,14 @@ const DADOS = {
     "imagem": "img/cartazes/2026-11-25-feliz-natal-e-2027-nas-pistas-moda-1.jpg",
     "alt": "Cartaz do próximo evento"
   },
-  "proximosEventos": [],
+  "proximosEventos": [
+    {
+      "titulo": "Head To Head  SprintCross",
+      "data": "2026-12-12",
+      "hora": "09:00",
+      "cartaz": "img/cartazes/2026-12-12-head-to-head-sprintcross.jpg"
+    }
+  ],
   "eventosRecentes": [
     {
       "titulo": "Motocross Vila Boa Quires Horarios",
