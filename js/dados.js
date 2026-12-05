@@ -1217,6 +1217,18 @@ const DADOS = {
           "ficheiro": "head-to-head-1-1-pdf.pdf"
         }
       ]
+    },
+    {
+      "titulo": "Vila boa Quires 20-12",
+      "data": "2026-12-20",
+      "estado": "final",
+      "pasta": "resultados/2026-12-20-vila-boa-quires-20-12/",
+      "documentos": [
+        {
+          "titulo": "Cartaz 20 12.jpeg",
+          "ficheiro": "vila-boa-20-12-jpeg.pdf"
+        }
+      ]
     }
   ],
   "patrocinadores": [
