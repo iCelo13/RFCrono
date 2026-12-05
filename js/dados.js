@@ -14,6 +14,12 @@ const DADOS = {
       "data": "2026-12-12",
       "hora": "09:00",
       "cartaz": "img/cartazes/2026-12-12-head-to-head-sprintcross.jpg"
+    },
+    {
+      "titulo": "Motocross Vila Boa Quires 2",
+      "data": "2026-12-20",
+      "hora": "09:00",
+      "cartaz": "img/cartazes/2026-12-20-motocross-vila-boa-quires-2.jpg"
     }
   ],
   "eventosRecentes": [
