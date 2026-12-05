@@ -1189,6 +1189,18 @@ const DADOS = {
           "ficheiro": "treinos-livres-crono.pdf"
         }
       ]
+    },
+    {
+      "titulo": "Head to Head",
+      "data": "2026-12-12",
+      "estado": "final",
+      "pasta": "resultados/2026-12-12-head-to-head/",
+      "documentos": [
+        {
+          "titulo": "Head To Head 1.png",
+          "ficheiro": "head-to-head-1-png.pdf"
+        }
+      ]
     }
   ],
   "patrocinadores": [
