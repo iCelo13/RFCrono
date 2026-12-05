@@ -1205,6 +1205,10 @@ const DADOS = {
         {
           "titulo": "Head To Head 1.png",
           "ficheiro": "head-to-head-1-png.pdf"
+        },
+        {
+          "titulo": "Head To Head  Cartaz",
+          "ficheiro": "head-to-head-1-1-pdf.pdf"
         }
       ]
     }
