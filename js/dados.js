@@ -10,12 +10,6 @@ const DADOS = {
   },
   "proximosEventos": [
     {
-      "titulo": "Head To Head  SprintCross",
-      "data": "2026-12-12",
-      "hora": "09:00",
-      "cartaz": "img/cartazes/2026-12-12-head-to-head-sprintcross.jpg"
-    },
-    {
       "titulo": "2 Vila Boa Quires",
       "data": "2026-12-20",
       "hora": "09:00",
@@ -29,6 +23,11 @@ const DADOS = {
     }
   ],
   "eventosRecentes": [
+    {
+      "titulo": "Head To Head  SprintCross",
+      "data": "2026-12-12",
+      "cartaz": "img/cartazes/2026-12-12-head-to-head-sprintcross.jpg"
+    },
     {
       "titulo": "Motocross Vila Boa Quires Horarios",
       "data": "2026-11-22",
