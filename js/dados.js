@@ -20,6 +20,12 @@ const DADOS = {
       "data": "2026-12-20",
       "hora": "09:00",
       "cartaz": "img/cartazes/2026-12-20-2-vila-boa-quires.jpg"
+    },
+    {
+      "titulo": "2 Vila Boa Quires",
+      "data": "2026-12-20",
+      "hora": "09:00",
+      "cartaz": "img/cartazes/2026-12-20-2-vila-boa-quires.jpg"
     }
   ],
   "eventosRecentes": [
