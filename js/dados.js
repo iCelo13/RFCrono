@@ -1240,6 +1240,10 @@ const DADOS = {
         {
           "titulo": "Cartaz 20-12",
           "ficheiro": "vila-boa-20-12-1.pdf"
+        },
+        {
+          "titulo": "Horario 20 12 2026",
+          "ficheiro": "horario-20-12-2026.pdf"
         }
       ]
     }
