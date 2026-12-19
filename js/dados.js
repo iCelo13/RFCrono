@@ -1236,6 +1236,10 @@ const DADOS = {
         {
           "titulo": "Cartaz",
           "ficheiro": "file-0000000019f881f4b8e19194d7fb4349-png.pdf"
+        },
+        {
+          "titulo": "Cartaz 20-12",
+          "ficheiro": "vila-boa-20-12-1.pdf"
         }
       ]
     }
