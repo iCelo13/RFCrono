@@ -1280,6 +1280,10 @@ const DADOS = {
         {
           "titulo": "2ª Manga Hobby",
           "ficheiro": "2-manga-hobby.pdf"
+        },
+        {
+          "titulo": "Geral Hobby",
+          "ficheiro": "geral-hobby.pdf"
         }
       ]
     }
