@@ -1260,6 +1260,22 @@ const DADOS = {
         {
           "titulo": "Mx Pro Cronometragem",
           "ficheiro": "mx-pro-cronometragem.pdf"
+        },
+        {
+          "titulo": "1ª Manga Classicas Feme S Radiador",
+          "ficheiro": "1-manga-classicas-feme-s-radiador.pdf"
+        },
+        {
+          "titulo": "1ª Manga Hobby",
+          "ficheiro": "1-manga-hobby.pdf"
+        },
+        {
+          "titulo": "1ª Manga Mx Pro",
+          "ficheiro": "1-manga-mx-pro.pdf"
+        },
+        {
+          "titulo": "Mx 1ª Manga Livres",
+          "ficheiro": "mx-1-manga-livres.pdf"
         }
       ]
     }
