@@ -5,7 +5,7 @@
 
 const DADOS = {
   "popup": {
-    "imagem": "img/cartazes/2026-11-25-feliz-natal-e-2027-nas-pistas-moda-1.jpg",
+    "imagem": "img/cartazes/2026-12-20-natal-a-equipe-rf-1.jpg",
     "alt": "Cartaz do próximo evento"
   },
   "proximosEventos": [
