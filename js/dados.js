@@ -1244,6 +1244,22 @@ const DADOS = {
         {
           "titulo": "Horario 20 12 2026",
           "ficheiro": "horario-20-12-2026.pdf"
+        },
+        {
+          "titulo": "Mx 50cc Livres Cronometrados",
+          "ficheiro": "mx-50cc-livres-cronometrados.pdf"
+        },
+        {
+          "titulo": "Mx Classicas Mx 50 S Radiador Treinos Cronometrados",
+          "ficheiro": "mx-classicas-mx-50-s-radiador-treinos-cronometrados.pdf"
+        },
+        {
+          "titulo": "Mx Hobby Cronometrados",
+          "ficheiro": "mx-hobby-cronometrados.pdf"
+        },
+        {
+          "titulo": "Mx Pro Cronometragem",
+          "ficheiro": "mx-pro-cronometragem.pdf"
         }
       ]
     }
